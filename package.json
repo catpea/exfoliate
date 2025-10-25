@@ -1,0 +1,50 @@
+{
+  "name": "exfoliate",
+  "version": "0.0.9",
+  "description": "Function inliner for reducing code complexity",
+  "main": "index.js",
+  "module": "index.js",
+  "type": "module",
+  "bin": {
+    "exfoliate": "cli.js"
+  },
+  "scripts": {
+    "save": "git add .; git commit -m 'Updated Release'; npm version patch; npm publish; git push --follow-tags;",
+    "test": "node --test",
+    "xprepublishOnly": "npm test"
+  },
+  "keywords": [
+    "inline",
+    "ast",
+    "optimization"
+  ],
+
+
+  "dependencies": {
+    "acorn": "^8.14.0",
+    "astring": "^1.9.0",
+    "haggis": "^1.0.3",
+    "prettier": "^3.4.2"
+  },
+
+
+  "author": "catpea (https://github.com/catpea)",
+  "license": "MIT",
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/catpea"
+  },
+
+
+ "repository": {
+    "type": "git",
+    "url": "git+https://github.com/catpea/exfoliate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/catpea/exfoliate/issues"
+  },
+  "homepage": "https://catpea.github.io/exfoliate"
+
+
+
+}
